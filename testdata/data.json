@@ -1,0 +1,32 @@
+[
+    {
+        "username":"standard_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    },
+      {
+        "username":"locked_out_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    },
+      {
+        "username":"problem_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    },
+      {
+        "username":"performance_glitch_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    },
+      {
+        "username":"error_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    },
+      {
+        "username":"visual_user",
+        "password":"secret_sauce",
+        "ExpectedOutcome":"successfully Login"
+    }
+]
